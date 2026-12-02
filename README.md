@@ -138,7 +138,7 @@ For API details and rate-limit behavior, see [`docs/GITHUB_API.md`](docs/GITHUB_
 
 ### Requirements
 
-- Node.js 24 or a compatible current Node.js release
+- Node.js 24 (the CI runtime) or a compatible current Node.js release
 - npm
 - Git
 - a modern browser
@@ -148,7 +148,7 @@ For API details and rate-limit behavior, see [`docs/GITHUB_API.md`](docs/GITHUB_
 ```bash
 git clone https://github.com/Ava-91/reposhot.git
 cd reposhot
-npm install
+npm ci
 npm run dev
 ```
 
@@ -164,7 +164,7 @@ npm run build
 npm audit
 ```
 
-The same core checks run in GitHub Actions CI. See [`docs/DEVELOPMENT.md`](docs/DEVELOPMENT.md) for the full development and troubleshooting guide.
+The same core checks run in GitHub Actions CI. Use `npm ci` for reproducible installs from the committed lockfile; dependency changes should update `package.json` and `package-lock.json` together. See [`docs/DEVELOPMENT.md`](docs/DEVELOPMENT.md) for the full development and troubleshooting guide.
 
 ---
 
